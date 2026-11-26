@@ -4,7 +4,7 @@
   "keywords": [],
   "license": "ISC",
   "main": "./src/index.js",
-  "name": "Node-GraphQL",
+  "name": "study-node-graphql-apollo",
   "scripts": {
     "start": "node --watch ./src/index.js"
   },
