@@ -1,4 +1,4 @@
-# study-node-graphql-apollo
+# node-graphql-apollo
 
 > A schema-first GraphQL API runtime built on Apollo Server 4, featuring relational type resolvers, nested graph queries, and interactive Apollo Sandbox exploration.
 
@@ -8,13 +8,13 @@
 
 ## 📌 Architecture & Overview
 
-`Node-GraphQL` implements a schema-first GraphQL API runtime powered by Apollo Server 4 and `graphql` 16. It deconstructs relational graph modeling across video games, user reviews, and authors, demonstrating how nested graph edges are resolved declaratively on demand without over-fetching or under-fetching.
+`node-graphql-apollo` implements a schema-first GraphQL API runtime powered by Apollo Server 4 and `graphql` 16. It deconstructs relational graph modeling across video games, user reviews, and authors, demonstrating how nested graph edges are resolved declaratively on demand without over-fetching or under-fetching.
 
 The server operates using modern ECMAScript Modules (ESM) with top-level `await` and Apollo Server's standalone HTTP server adapter.
 
 ```
                               +-----------------------------------------------+
-                              |                 Node-GraphQL                  |
+                              |              node-graphql-apollo              |
                               |                 (Port: 4000)                  |
                               |                                               |
 [ GraphQL Client / Sandbox ]  |  +--------------------+                       |
